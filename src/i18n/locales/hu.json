@@ -513,14 +513,6 @@
             "paragraphs": [
               "A hozzájárulás bármikor, korlátozás nélkül visszavonható a lábléc „Süti beállítások” hivatkozásán keresztül, illetve a böngésző süti-beállításaiban. A visszavonás nem érinti a visszavonás előtti adatkezelés jogszerűségét."
             ]
-          },
-          "lovable": {
-            "title": "Kiegészítés: Lovable látogatói analitika",
-            "paragraphs": [
-              "A kattintások mérését a hozzájárulás elfogadásáig visszatartjuk; a Global Privacy Control böngészőjelzést küldő látogatóknál kattintásokat nem rögzítünk. Az oldalmegtekintéseket, az oldalon töltött időt, az oldalbetöltés sebességét és a hibákat minden látogatónál mérjük, sütik és személyazonosítás nélkül.",
-              "A Lovable analitikája nem használ sütiket, nem tárol semmit a látogató eszközén, nem őrzi meg az IP-címeket, és nem azonosítja a látogatókat. Rögzíti a meglátogatott oldalakat, a látogatás forrását, az országot, a böngészőt, az operációs rendszert és az eszköz típusát, az oldalon töltött időt, az oldalbetöltés sebességét, a hibákat és — hozzájárulás után — a kattintásokat. A részletes adatok megőrzési ideje 90 nap, a napi összesítéseké egy év.",
-              "A Lovable számunkra gyűjti ezeket az adatokat. Az adatkezelését a Lovable adatvédelmi tájékoztatója ismerteti: https://lovable.dev/privacy"
-            ]
           }
         }
       },

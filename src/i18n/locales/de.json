@@ -519,14 +519,6 @@
             "paragraphs": [
               "Sie können Ihre Einwilligung jederzeit ohne Einschränkung über den Link „Cookie-Einstellungen“ in der Fußzeile oder über die Cookie-Einstellungen Ihres Browsers widerrufen. Der Widerruf berührt nicht die Rechtmäßigkeit der Verarbeitung vor dem Widerruf."
             ]
-          },
-          "lovable": {
-            "title": "Ergänzung: Besucheranalyse durch Lovable",
-            "paragraphs": [
-              "Klicks werden erst nach Ihrer Einwilligung erfasst; bei Besuchern, deren Browser das Signal Global Privacy Control sendet, werden keine Klicks erfasst. Seitenbesuche, Verweildauer, Ladegeschwindigkeit und Fehler werden bei allen Besuchern ohne Cookies und ohne Identifizierung erfasst.",
-              "Die Analyse durch Lovable verwendet keine Cookies, speichert nichts auf dem Gerät der Besucher, bewahrt keine IP-Adressen auf und identifiziert keine Besucher. Erfasst werden die besuchten Seiten, die Herkunft der Besuche, Land, Browser, Betriebssystem und Gerätetyp, Verweildauer, Ladegeschwindigkeit, Fehler und — nach Einwilligung — Klicks. Detaillierte Daten werden 90 Tage, tägliche Zusammenfassungen ein Jahr aufbewahrt.",
-              "Lovable erhebt diese Daten für uns. Die Datenschutzhinweise von Lovable erläutern die Verarbeitung: https://lovable.dev/privacy"
-            ]
           }
         }
       },

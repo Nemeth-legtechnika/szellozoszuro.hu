@@ -13,7 +13,7 @@ const KeyValueTable = ({ rows, label }: { rows: string[][]; label: string }) => 
               {key}
             </th>
             <td className="break-words p-3 align-top text-muted-foreground sm:p-4">
-              <PrivacyText text={value ?? ''} />
+              <PrivacyText text={value} />
             </td>
           </tr>
         ))}

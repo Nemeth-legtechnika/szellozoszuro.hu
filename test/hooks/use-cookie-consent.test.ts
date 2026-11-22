@@ -110,8 +110,8 @@ describe('useCookieConsent', () => {
 
   it('revokes all four granted signals before reopening every mounted banner hook', () => {
     localStorage.setItem('cookieConsent', 'granted')
-    const first = renderHook(() => useCookieConsent())
-    const second = renderHook(() => useCookieConsent())
+    const { result: firstResult } = renderHook(() => useCookieConsent())
+    const { result: secondResult } = renderHook(() => useCookieConsent())
     mockGtag.mockClear()
 
     act(() => {
@@ -119,8 +119,8 @@ describe('useCookieConsent', () => {
     })
 
     expect(localStorage.getItem('cookieConsent')).toBeNull()
-    expect(first.result.current.status).toBe('undecided')
-    expect(second.result.current.status).toBe('undecided')
+    expect(firstResult.current.status).toBe('undecided')
+    expect(secondResult.current.status).toBe('undecided')
     expect(mockGtag).toHaveBeenCalledExactlyOnceWith('consent', 'update', {
       ad_storage: 'denied',
       ad_user_data: 'denied',
@@ -128,9 +128,9 @@ describe('useCookieConsent', () => {
       analytics_storage: 'denied',
     })
     act(() => {
-      first.result.current.decline()
+      firstResult.current.decline()
     })
-    expect(second.result.current.status).toBe('denied')
+    expect(secondResult.current.status).toBe('denied')
     expect(localStorage.getItem('cookieConsent')).toBe('denied')
   })
 

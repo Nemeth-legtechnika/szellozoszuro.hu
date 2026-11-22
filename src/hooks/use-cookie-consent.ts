@@ -71,7 +71,9 @@ export function useCookieConsent() {
       setStatus((event as CustomEvent<ConsentStatus>).detail)
     }
     window.addEventListener(CONSENT_CHANGE_EVENT, onChange)
-    return () => { window.removeEventListener(CONSENT_CHANGE_EVENT, onChange); }
+    return () => {
+      window.removeEventListener(CONSENT_CHANGE_EVENT, onChange)
+    }
   }, [])
 
   const accept = useCallback(() => {
