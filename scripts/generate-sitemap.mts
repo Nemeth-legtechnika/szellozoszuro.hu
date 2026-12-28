@@ -1,8 +1,7 @@
 import { writeFileSync, mkdirSync } from 'fs'
 import { dirname, resolve } from 'path'
+import { isCanonicalPath, toCanonicalUrl } from '../src/lib/canonical.ts'
 import { getStaticPages, getBlogSlugs } from './resolve-routes.mts'
-
-const BASE_URL = 'https://szellozoszuro.hu'
 
 // Parse CLI args
 function parseArgs() {
@@ -27,8 +26,8 @@ function escapeXml(str: string) {
 }
 
 function buildAlternateLinks(huPath: string, dePath: string) {
-  const huUrl = `${BASE_URL}${huPath}`
-  const deUrl = `${BASE_URL}${dePath}`
+  const huUrl = toCanonicalUrl(huPath)
+  const deUrl = toCanonicalUrl(dePath)
   return [
     `    <xhtml:link rel="alternate" hreflang="hu" href="${escapeXml(huUrl)}" />`,
     `    <xhtml:link rel="alternate" hreflang="de" href="${escapeXml(deUrl)}" />`,
@@ -62,23 +61,26 @@ function main() {
   // Load blog posts
   const blogPosts = getBlogSlugs()
 
+  // Pages that duplicate another page do not belong in the sitemap
+  const staticPages = getStaticPages().filter((page) => isCanonicalPath(page.path))
+
   const urls = []
 
   // Static routes — Hungarian (default, no prefix)
-  for (const route of getStaticPages()) {
+  for (const route of staticPages) {
     const huPath = route.path
     const dePath = route.path === '/' ? '/de' : `/de${route.path}`
-    const loc = `${BASE_URL}${huPath}`
+    const loc = toCanonicalUrl(huPath)
     urls.push(
       buildUrlEntry(loc, today, route.sitemapChangefreq, route.sitemapPriority, huPath, dePath),
     )
   }
 
   // Static routes — German (/de prefix)
-  for (const route of getStaticPages()) {
+  for (const route of staticPages) {
     const huPath = route.path
     const dePath = route.path === '/' ? '/de' : `/de${route.path}`
-    const loc = `${BASE_URL}${dePath}`
+    const loc = toCanonicalUrl(dePath)
     urls.push(
       buildUrlEntry(loc, today, route.sitemapChangefreq, route.sitemapPriority, huPath, dePath),
     )
@@ -88,7 +90,7 @@ function main() {
   for (const post of blogPosts) {
     const huPath = post.pattern
     const dePath = `/de${post.pattern}`
-    const loc = `${BASE_URL}${huPath}`
+    const loc = toCanonicalUrl(huPath)
     const lastmod = post.date.replace(/\./g, '-')
     urls.push(
       buildUrlEntry(loc, lastmod, post.sitemapChangefreq, post.sitemapPriority, huPath, dePath),
@@ -99,7 +101,7 @@ function main() {
   for (const post of blogPosts) {
     const huPath = post.pattern
     const dePath = `/de${post.pattern}`
-    const loc = `${BASE_URL}${dePath}`
+    const loc = toCanonicalUrl(dePath)
     const lastmod = post.date.replace(/\./g, '-')
     urls.push(
       buildUrlEntry(loc, lastmod, post.sitemapChangefreq, post.sitemapPriority, huPath, dePath),

@@ -18,10 +18,11 @@ const staticRoutes = [
   '/contact',
   '/gyik',
   '/aszf',
-  '/terms',
   '/privacy',
   '/shipping',
 ]
+
+const withSlash = (path: string) => (path.endsWith('/') ? path : `${path}/`)
 
 describe('generate-sitemap', () => {
   let xml: string
@@ -48,22 +49,32 @@ describe('generate-sitemap', () => {
 
   it('includes all static routes in Hungarian', () => {
     for (const route of staticRoutes) {
-      expect(xml).toContain(`<loc>${BASE_URL}${route}</loc>`)
+      expect(xml).toContain(`<loc>${BASE_URL}${withSlash(route)}</loc>`)
     }
   })
 
   it('includes all static routes in German', () => {
     for (const route of staticRoutes) {
       const dePath = route === '/' ? '/de' : `/de${route}`
-      expect(xml).toContain(`<loc>${BASE_URL}${dePath}</loc>`)
+      expect(xml).toContain(`<loc>${BASE_URL}${withSlash(dePath)}</loc>`)
     }
   })
 
   it('includes all blog post URLs in both languages', () => {
     for (const post of blogPosts) {
-      expect(xml).toContain(`<loc>${BASE_URL}/blog/${post.slug}</loc>`)
-      expect(xml).toContain(`<loc>${BASE_URL}/de/blog/${post.slug}</loc>`)
+      expect(xml).toContain(`<loc>${BASE_URL}/blog/${post.slug}/</loc>`)
+      expect(xml).toContain(`<loc>${BASE_URL}/de/blog/${post.slug}/</loc>`)
     }
+  })
+
+  it('lists only trailing-slash URLs', () => {
+    const urls = [...xml.matchAll(/(?:<loc>|href=")(https:[^<"]+)/g)].map((match) => match[1])
+    expect(urls.length).toBeGreaterThan(0)
+    expect(urls.filter((url) => !url.endsWith('/'))).toEqual([])
+  })
+
+  it('leaves out /terms, which duplicates /aszf', () => {
+    expect(xml).not.toContain('/terms')
   })
 
   it('includes lastmod for blog posts in ISO format', () => {
