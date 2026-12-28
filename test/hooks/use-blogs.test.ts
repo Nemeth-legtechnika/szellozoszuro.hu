@@ -1,7 +1,15 @@
 import { renderHook } from '@testing-library/react'
-import { describe, expect, it, vi } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 
+import blogPosts from '@/assets/data/blogs.json'
+import germanSections from '@/assets/data/blogs-de.json'
 import useBlogs from '@/hooks/use-blogs'
+
+const i18nState = vi.hoisted(() => ({ language: 'hu' }))
+
+vi.mock('react-i18next', () => ({
+  useTranslation: () => ({ i18n: i18nState }),
+}))
 
 vi.mock('@/hooks/use-image', () => ({
   default: () => ({
@@ -10,6 +18,35 @@ vi.mock('@/hooks/use-image', () => ({
 }))
 
 describe('useBlogs', () => {
+  beforeEach(() => {
+    i18nState.language = 'hu'
+  })
+
+  it('uses the German section texts when the language is German', () => {
+    const filter = (p: { slug: string }) => p.slug === 'miert-fontos-a-rendszeres-szurocsere'
+    const titles = () =>
+      renderHook(() => useBlogs({ filter })).result.current[0].sections.map((s) =>
+        'title' in s ? s.title : undefined,
+      )
+
+    expect(titles()).toContain('Emelkedő villanyszámla')
+
+    i18nState.language = 'de'
+    expect(titles()).toContain('Steigende Stromrechnung')
+    expect(titles()).not.toContain('Emelkedő villanyszámla')
+  })
+
+  it.each(blogPosts)('has a German text for every section of $slug', ({ slug, sections }) => {
+    const translated: Record<string, Record<string, object>> = germanSections
+
+    for (const section of sections) {
+      const expected = Object.keys(section).filter((key) =>
+        ['title', 'content', 'caption'].includes(key),
+      )
+      expect(Object.keys(translated[slug][section.id]).sort()).toEqual(expected.sort())
+    }
+  })
+
   it('filters blog posts by slug', () => {
     const { result } = renderHook(() =>
       useBlogs({ filter: (p) => p.slug === 'miert-fontos-a-rendszeres-szurocsere' }),

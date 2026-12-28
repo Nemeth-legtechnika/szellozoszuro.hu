@@ -1,17 +1,32 @@
+import { useTranslation } from 'react-i18next'
+
 import blogPosts from '@/assets/data/blogs.json'
+import germanSections from '@/assets/data/blogs-de.json'
 import { Blog, Callout, Heading, Image, Intro, SectionItem } from '@/components/blog/blog'
 import useImage from '@/hooks/use-image'
 
 type BlogData = (typeof blogPosts)[number]
 
+type SectionText = { title?: string; content?: string; caption?: string }
+
+/** German section texts by blog slug, then by section id. */
+const sectionsDe: Partial<Record<string, Partial<Record<string, SectionText>>>> = germanSections
+
 type UseBlogsProps = {
   filter: (blog: Blog) => boolean
 }
 
-const mapBlog = (blog: BlogData, imageSrc: (filename?: string) => string): Blog => {
+const mapBlog = (
+  blog: BlogData,
+  imageSrc: (filename?: string) => string,
+  isGerman: boolean,
+): Blog => {
   const { sections, image, ...rest } = blog
+  const translations = isGerman ? sectionsDe[blog.slug] : undefined
 
   const mappedSections = sections
+    // Sections without a translation keep their Hungarian text
+    .map((section) => ({ ...section, ...translations?.[section.id] }))
     .map((section) => {
       switch (section.type) {
         case 'callout':
@@ -52,7 +67,10 @@ const mapBlog = (blog: BlogData, imageSrc: (filename?: string) => string): Blog 
 
 const useBlogs = ({ filter }: UseBlogsProps): Blog[] => {
   const { imageSrc } = useImage()
-  return blogPosts.map((blog) => mapBlog(blog, imageSrc)).filter((blog) => filter(blog))
+  const { i18n } = useTranslation()
+  const isGerman = i18n.language === 'de'
+
+  return blogPosts.map((blog) => mapBlog(blog, imageSrc, isGerman)).filter((blog) => filter(blog))
 }
 
 export default useBlogs

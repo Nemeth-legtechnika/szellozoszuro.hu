@@ -1,0 +1,362 @@
+{
+  "miert-fontos-a-rendszeres-szurocsere": {
+    "1": {
+      "content": "Viele fragen uns, was passiert, wenn der alte Filter „nur noch einen Monat“ im Gerät bleibt. Als Fachleute kennen wir die Zahlen: Ein vernachlässigter Filter verschlechtert nicht nur die Luftqualität, sondern kann auch erhebliche Kosten verursachen."
+    },
+    "2": {
+      "title": "Der Wärmetauscher in Gefahr",
+      "content": "Der Filter ist die erste Verteidigungslinie. Ist er gesättigt, kann Feinstaub hindurchgelangen und sich zwischen den Lamellen des Wärmetauschers ablagern. Ein Filter kostet nur einen Bruchteil einer professionellen Reinigung oder eines neuen Wärmetauschers."
+    },
+    "3": {
+      "title": "Steigende Stromrechnung",
+      "content": "Ein verschmutzter Filter bedeutet einen höheren Widerstand. Die Ventilatoren des Geräts müssen stärker arbeiten und laufen mit höherer Drehzahl, was den Energieverbrauch spürbar erhöht."
+    },
+    "4": {
+      "title": "Lärmbelastung",
+      "content": "Durch den gedrosselten Luftstrom wird die Anlage lauter. Damit geht einer der größten Vorteile der Lüftung mit Wärmerückgewinnung verloren: der leise, unauffällige Betrieb."
+    },
+    "5": {
+      "title": "Unser Expertentipp",
+      "content": "Kontrollieren Sie Ihre Filter alle 3–4 Monate und wechseln Sie sie mindestens zweimal im Jahr komplett!"
+    }
+  },
+  "szuroosztályok-magyarazata": {
+    "1": {
+      "content": "Wir erleben oft, dass sich Nutzer im Dschungel der Buchstaben und Zahlen verlieren. Die Pusteblume auf dem Bild ist wunderschön, für Allergiker aber der Feind schlechthin. Als Fachleute erklären wir Ihnen einfach, welcher Filter wofür geeignet ist."
+    },
+    "2": {
+      "title": "G4 (Grobfilter) – der Leibwächter des Geräts",
+      "content": "Er ist der „Arbeiter“ unter den Filtern. Er hält Insekten, größere Staubflocken, Haare und Pappelflaum zurück.\n\nSein Zweck: vor allem der mechanische Schutz des Lüftungsgeräts vor grober Verschmutzung."
+    },
+    "3": {
+      "title": "F7 (Feinfilter) – der Beschützer der Familie",
+      "content": "Diese Stufe stoppt die Gefahren, die mit bloßem Auge kaum zu sehen sind: Pollen, Feinstaub und einen Teil des Smogs.\n\nSein Zweck: gesunde, saubere Raumluft. Wenn es in der Familie Allergiker gibt oder Sie an einer stark befahrenen Straße wohnen, ist dieser Typ unverzichtbar."
+    },
+    "4": {
+      "title": "M5 (Mediumfilter)",
+      "content": "Der goldene Mittelweg. Er filtert besser als G4, hält die feinsten Pollen aber noch nicht so wirksam zurück wie F7."
+    },
+    "5": {
+      "title": "F9 / ePM1 – Premiumschutz und Smogfilterung für die Großstadt",
+      "content": "Die höchste Filterstufe: Sie hält auch unsichtbare Rußpartikel, einen Teil der Bakterien und die für Smog verantwortlichen Mikrostäube zurück.\n\nWann ist sie die richtige Wahl? Wenn Sie an einer stark befahrenen Straße oder in der Großstadt wohnen oder unter Asthma leiden.\n\nWann nicht? Im Winter, wenn hohe Luftfeuchtigkeit und feine Rußpartikel in der Luft den Filter sehr schnell zusetzen können. In dieser Zeit verkürzt sich also die Dauer des hochwertigen Schutzes.\n\nWichtig: Filter mit ePM1-Klassifizierung liefern die sauberste Luft – je höher der Prozentwert, desto besser."
+    },
+    "6": {
+      "title": "Unser Expertentipp",
+      "content": "Die am weitesten verbreitete und auch von uns empfohlene Kombination: Setzen Sie auf der Zuluftseite (Frischluft, die angesaugt wird) Ihrer Gesundheit zuliebe einen F7-Pollenfilter ein. Auf der Abluftseite genügt ein G4-Filter, der das Gerät vor dem Staub aus den Räumen schützt."
+    }
+  },
+  "teli-szelloztes-es-paratartalom": {
+    "1": {
+      "content": "Im Winter erleben viele, dass die Luftfeuchtigkeit in den Räumen drastisch sinkt. Das führt zu einem trockenen Hals und beeinträchtigt das Wohlbefinden. Die auf dem Bild gezeigten 25 % Luftfeuchtigkeit sind ein typisches Beispiel dafür. Als Fachleute sehen wir aber auch die andere, verborgene Seite dieses Vorgangs, die sich im Inneren des Geräts abspielt."
+    },
+    "2": {
+      "title": "Warum ist die Luft im Winter so trocken?",
+      "content": "Kalte Außenluft enthält wenig Feuchtigkeit, und sobald das Gerät sie erwärmt, sinkt die relative Luftfeuchtigkeit. Moderne Enthalpie-Wärmetauscher können hier helfen, das Herzstück der Anlage bleibt aber der saubere Filter. Und hier kommt ein entscheidender Zusammenhang ins Spiel:"
+    },
+    "3": {
+      "title": "Feuchtigkeit und verschmutzter Filter: ein gefährliches Duo",
+      "content": "Bei feuchtem, nebligem Winterwetter werden die außenluftseitigen Filtereinsätze (besonders solche auf Papierbasis) unweigerlich feucht. Ist der Filter bereits gesättigt und verschmutzt, bindet die dichte Staubschicht die Feuchtigkeit, und der Filter kann nicht schnell und wirksam trocknen."
+    },
+    "4": {
+      "title": "Das kann ernste Folgen haben",
+      "content": "• Unangenehme Gerüche: In der dauerhaft feuchten Staubschicht können sich Mikroorganismen vermehren und einen muffigen Geruch in der Wohnung verbreiten.\n\n• Verformung: Ein durchnässter, schwerer und verschmutzter Filterrahmen oder Filtereinsatz kann sich verformen.\n\n• Schäden am Gerät: Neben dem verformten Filter strömt die Luft ungefiltert vorbei, sodass der Schmutz direkt den teuren Wärmetauscher zusetzt."
+    },
+    "5": {
+      "title": "Der Schlüssel zur Lösung",
+      "content": "Ein sauberer Filter sichert im Winter also nicht nur die Luftqualität, sondern ist auch die Grundvoraussetzung für ein intaktes Gerät und einen geruchsfreien Betrieb."
+    },
+    "6": {
+      "title": "Unser Expertentipp",
+      "content": "Wenn Sie im Winter weniger als 40 % Luftfeuchtigkeit messen, reduzieren Sie die Lüftungsstufe! Und denken Sie daran: Auch dann ist ein sauberer Filter entscheidend, um Verformungen durch Feuchtigkeit und unangenehme Gerüche zu vermeiden."
+    }
+  },
+  "szellozteto-tisztitas-csohalozat": {
+    "1": {
+      "content": "Neben dem regelmäßigen Filterwechsel ist die periodische Reinigung der gesamten Anlage (Gerät und Luftkanäle) unerlässlich. Nach unserer fachlichen Erfahrung empfiehlt es sich, das Rohrnetz spätestens alle 2 Jahre vollständig überprüfen und desinfizieren zu lassen. Danach können Ablagerungen die Effizienz der Anlage bereits spürbar beeinträchtigen."
+    },
+    "2": {
+      "title": "Wann ist es Zeit für die Reinigung?",
+      "content": "Die fachliche Empfehlung ist eindeutig: Lassen Sie die gesamte Anlage spätestens alle 2 Jahre überprüfen und desinfizieren. Danach können Ablagerungen die Effizienz der Anlage und die Qualität der Raumluft bereits spürbar beeinträchtigen."
+    },
+    "3": {
+      "title": "Schutz des Abluftrohrnetzes: die unsichtbare Gefahr",
+      "content": "Viele achten nur auf die Filter im Gerät, doch über die Sauberkeit der Anlage wird schon an den Abluftstellen (Küche, Bad, WC) entschieden. Bleiben die Ventilanschlüsse auf der Abluftseite ungeschützt, beginnt eine gefährliche Kettenreaktion:"
+    },
+    "4": {
+      "title": "Ablagerungen und sinkender Querschnitt",
+      "content": "Eindringender Staub, Flusen und Küchendunst lagern sich an der Innenwand der Rohre ab. Diese Schicht wird immer dicker, sodass der nutzbare Rohrquerschnitt immer kleiner wird."
+    },
+    "5": {
+      "title": "Überlastung der Ventilatoren",
+      "content": "Wegen des kleineren Querschnitts muss das Gerät einen deutlich höheren Widerstand überwinden. Die Ventilatoren laufen mit höherer Drehzahl und unter ständig erhöhter Belastung."
+    },
+    "6": {
+      "title": "Ausfall",
+      "content": "Diese Dauerbelastung führt früher oder später zu einem vorzeitigen, kostspieligen Ausfall des Ventilatormotors."
+    },
+    "7": {
+      "title": "Die Lösung: G2-Filtervlies und fachgerechte Wartung",
+      "content": "Die Lösung ist einfacher, als Sie denken: Ein G2-Filtervlies (Kegelfilter), das in die Ventilanschlüsse eingesetzt wird, hält den Schmutz bereits am Eintrittspunkt zurück. So bleibt nicht nur das Rohrnetz sauber, auch die Lebensdauer des Lüftungsgeräts lässt sich deutlich verlängern."
+    },
+    "8": {
+      "title": "Unser Expertentipp",
+      "content": "Der Filterwechsel (und die Verwendung von Ventilfiltern) ist Ihre Aufgabe, die Innenreinigung des Geräts und die Desinfektion überlassen Sie aber besser einem Fachbetrieb! Eine Wartung alle 2 Jahre sorgt für einen leisen Betrieb und ein hygienisches Zuhause."
+    }
+  },
+  "allergiaszezon-pollenmentes-otthon": {
+    "1": {
+      "content": "Der Frühling naht und mit ihm die Pollensaison? Für Allergiker sollte das eigene Zuhause ein sicherer Rückzugsort sein. Gestützt auf die fachliche Erfahrung von szelloztetes.eu zeigen wir Ihnen, wie Sie das erreichen."
+    },
+    "2": {
+      "title": "Warum reicht ein einfacher Filter nicht aus?",
+      "content": "Die meisten Lüftungsgeräte sind serienmäßig mit einem G4-Filter ausgestattet. Die Klasse G4 hält nur größere Staubflocken und Insekten zurück. Pollenkörner (oft zwischen 10 und 100 µm groß) gelangen leicht hindurch."
+    },
+    "3": {
+      "title": "Der F7-Filter: Garant für ein pollenfreies Zuhause",
+      "content": "Die Lösung ist ein F7-Feinstaubfilter (ePM1) auf der Zuluftseite.\n\nWirksamkeit: Diese Filterklasse hält bereits einen erheblichen Teil der Partikel zwischen 0,3 und 1 µm zurück, Pollen filtert sie mit nahezu 100 % Wirksamkeit.\n\nLebensqualität: Schluss mit Niesen, roten Augen und nächtlicher Atemnot in den eigenen vier Wänden."
+    },
+    "4": {
+      "title": "Expertentipps für die Allergiesaison",
+      "content": "• Rechtzeitiger Wechsel: Warten Sie nicht auf den Höhepunkt der Saison! Wechseln Sie Ihre Filter bereits Ende Februar oder Anfang März.\n\n• Ventilschutz: Vergessen Sie auch den Schutz der Abluftventile nicht (mit G2-Kegelfiltern), damit jeder Teil der Anlage sauber bleibt.\n\n• Kontrolle: Bei sehr hoher Staubbelastung (z. B. durch Straßenbau oder starke Blüte in der Umgebung) sehen Sie jeden Monat nach dem Zustand des F7-Filters!"
+    },
+    "5": {
+      "title": "Folgen Sie uns auch auf Facebook!",
+      "content": "Laufend neue Tipps, Videohilfen und aktuelle Aktionen finden Sie auch auf unserer Facebook-Seite. Als Mitglied unserer Community erfahren Sie dort sofort von neuen Technologien und Wartungstipps."
+    },
+    "6": {
+      "caption": "Filterklassen und ihre Wirksamkeit bei verschiedenen Partikelgrößen. Deutlich zu sehen: Erst ab Klasse F7 besteht echter Schutz vor Pollen."
+    },
+    "7": {
+      "title": "Sind Sie bereit für die Allergiesaison?",
+      "content": "Kaufen Sie einen F7-Pollenfilter für Ihr Gerät und genießen Sie saubere, pollenfreie Luft in Ihrem Zuhause! In unserem Webshop finden Sie Original- und Alternativfilter für die meisten Hersteller."
+    }
+  },
+  "utangyartott-szurok-valasztas": {
+    "1": {
+      "content": "Als Besitzer von Lüftungsanlagen mit Wärmerückgewinnung wissen wir: Der Filterwechsel ist das A und O. Viele haben Bedenken gegenüber Alternativfiltern. Als Fachleute verraten wir Ihnen: Man kann klug sparen, ohne auf Wirksamkeit zu verzichten."
+    },
+    "2": {
+      "title": "Warum kann ein schlechter Alternativfilter „ärgerlich“ sein?",
+      "content": "Ungeeignete Filter können zwei Hauptprobleme verursachen:\n\n• Zu hoher Luftwiderstand: Ist das Material ungeeignet, muss der Ventilator mehr leisten. Das führt zu einer höheren Stromrechnung und vorzeitigem Verschleiß des Motors.\n\n• Geringe Filterwirkung: Hält die Struktur des Materials den Feinstaub nicht zurück, lagert er sich im Wärmetauscher und in den Rohren ab. Später wird dann eine sehr teure Reinigung nötig."
+    },
+    "3": {
+      "title": "4 Dinge, die wir als Fachleute garantieren",
+      "content": "Bei der Zusammenstellung des Sortiments von szellozoszuro.hu haben wir das Filtern bereits für Sie übernommen:"
+    },
+    "4": {
+      "title": "1. Deutsches Premium-Material (Sandler AG)",
+      "content": "Wir verwenden nur synthetische Materialien, deren Luftdurchlässigkeit genau den Vorgaben der Hersteller (Vaillant, Bosch, Helios usw.) entspricht."
+    },
+    "5": {
+      "title": "2. Zertifizierung nach ISO 16890",
+      "content": "Unsere Filter werden in akkreditierten Labors geprüft. ePM1 70 % bedeutet bei uns tatsächlich, dass Smog und Pollen zurückgehalten werden."
+    },
+    "6": {
+      "title": "3. PFAS-frei und hygienisch",
+      "content": "Sie entsprechen den Anforderungen der VDI 6022 und bringen somit keine schädlichen Chemikalien in Ihr Zuhause."
+    },
+    "7": {
+      "title": "4. Exakte Passform",
+      "content": "Unsere Produkte (ob für Wolf, Zehnder oder Stiebel Eltron) passen millimetergenau in die Originalaufnahme."
+    },
+    "8": {
+      "title": "Unser Expertentipp",
+      "content": "Achten Sie nicht nur auf den Preis! Ein Motortausch wegen eines minderwertigen Filters kann die Ersparnis von zehn Jahren an einem einzigen Tag aufzehren. Entscheiden Sie sich für geprüfte Qualität!"
+    }
+  },
+  "aktiv-szen-szuro-mukodes": {
+    "1": {
+      "content": "Wenn von Luftfilterung die Rede ist, denken die meisten an herkömmliche mechanische Filter der Klassen G4, F7 oder F9. Diese Filter wirken wie ein „Sieb“: Sie lassen die Luft durch und halten Partikel (Staub, Pollen, Feinstaub) in ihrem Gewebe zurück. Was aber ist mit Schadstoffen, die keine Partikel, sondern Gase sind? Denken wir an unangenehme Gerüche, flüchtige organische Verbindungen (VOC), Abgasgestank oder industrielle Luftverschmutzung. Dagegen sind herkömmliche Filter machtlos."
+    },
+    "2": {
+      "title": "Die Grenzen der mechanischen Filterung",
+      "content": "Ein G4-, F7- oder auch F9-Filter hält feste Partikel hervorragend zurück. Das Prinzip ist einfach: Je feiner das Gewebe, desto kleinere Partikel werden erfasst. Geruchsmoleküle und gasförmige Schadstoffe sind jedoch so klein, dass sie selbst das dichteste Gewebe mühelos passieren. Brandgeruch aus der Küche, Abgase vom nahen Verkehr oder der Rauch aus dem Kamin des Nachbarn: All das verlangt nach einer anderen Lösung."
+    },
+    "3": {
+      "title": "Aktivkohle: der Vergleich mit der „magnetischen Oberfläche“",
+      "content": "Aktivkohle wirkt grundlegend anders als ein mechanischer Filter. Das Verfahren heißt Adsorption. Stellen Sie sich einen riesigen mikroskopischen Schwamm vor, dessen innere Oberfläche erstaunlich groß ist – schon 1 Gramm Aktivkohle kann eine innere Oberfläche von bis zu 3000 m² haben!\n\nDiese Oberfläche wirkt auf Gasmoleküle wie ein Magnet: Geruchsmoleküle, VOC und andere gasförmige Schadstoffe bleiben daran „haften“. So gelangen deutlich weniger Gerüche mit der Luft in die Wohnung. („Völlig geruchsfrei“ wäre übertrieben: Die in Lüftungsgeräten verwendete Kohlemenge verringert die Geruchsbelastung wirksam, neutralisiert Gase aber nicht vollständig. Nach den Rückmeldungen unserer Kunden ist der Unterschied trotzdem deutlich spürbar.)"
+    },
+    "4": {
+      "title": "MUK 10 oder MUK 25 – welchen soll ich wählen?",
+      "content": "Aktivkohlefilter für Lüftungsanlagen unterscheiden sich nach ihrer Kohlemenge. Die beiden gängigsten Kategorien sind MUK 10 und MUK 25."
+    },
+    "5": {
+      "title": "MUK 10 – Basisschutz für die Stadt",
+      "content": "MUK-10-Filter enthalten ca. 100 g/m² Aktivkohle. Diese Stufe ist ideal als grundlegender Geruchsschutz: wenn Sie an einer stärker befahrenen Straße wohnen oder zeitweise die städtische Luftverschmutzung bemerken. MUK 10 filtert verkehrsbedingte Schadstoffe und leichte Industriegerüche wirksam.\n\nIn unserem Webshop ist dies der Standardtyp, der ab Lager verfügbar ist."
+    },
+    "6": {
+      "title": "MUK 25 – intensiver Schutz mit der 2,5-fachen Kohlemenge",
+      "content": "MUK-25-Filter enthalten ca. 250 g/m² Aktivkohle – das ist 2,5-mal so viel wie bei MUK 10! Diese Kategorie empfiehlt sich, wenn:\n\n• Sie in einer stark belasteten, von Smog betroffenen Stadtlage wohnen\n• in der Nachbarschaft regelmäßig mit Holz oder Kohle geheizt wird (Kaminrauch)\n• landwirtschaftliche Gerüche (Düngung, Tierhaltung) Ihr Grundstück erreichen\n• Sie in der Nähe eines Industriebetriebs wohnen\n\nDiese Ausführung fertigen wir auf individuelle Anfrage.\n\n⚠️ Wichtiger fachlicher Hinweis: Wegen der dichteren Struktur verursacht MUK 25 einen erheblichen Strömungswiderstand und beansprucht das Gerät stark. Vor dem Einbau sind immer die Leistung und die Reserven des Geräts zu prüfen – der Filter eignet sich nicht für jede Anlage!"
+    },
+    "7": {
+      "caption": "Die Filter bilden die „zweite Verteidigungslinie“ im Gerät. Der Aktivkohlefilter neben dem mechanischen Filter hält auch gasförmige Schadstoffe zurück."
+    },
+    "8": {
+      "title": "Gute Planung zählt: die Lage der Außenluftansaugung",
+      "content": "Wie wirksam ein Aktivkohlefilter ist, hängt nicht nur von seiner Qualität ab, sondern auch davon, wo die Lüftungsanlage die Außenluft ansaugt. Liegt die Ansaugöffnung ungünstig, kann selbst der stärkste Filter keine Wunder wirken."
+    },
+    "9": {
+      "title": "Windrichtung (in Ungarn Nordwest)",
+      "content": "Die Ansaugstelle für die Außenluft planen wir möglichst auf der Seite der Hauptwindrichtung. In Ungarn ist das in der Regel die Nordwestseite. So bekommen wir die sauberste Luft."
+    },
+    "10": {
+      "title": "Geschützte Lage",
+      "content": "Vermeiden Sie eine Ansaugung neben Carports, Müllplätzen oder den Lüftungsöffnungen der Garage! Die Luft von solchen Stellen kann von vornherein belastet sein."
+    },
+    "11": {
+      "title": "„Kamineffekt“ – Abstand zur Fortluft",
+      "content": "Zwischen der Fortluftöffnung der Anlage (wo die „verbrauchte“ Luft ausgeblasen wird) und der Ansaugöffnung sollten mindestens 2–3 Meter Abstand liegen. Sind sie zu nah beieinander, saugt die Anlage die verbrauchte Luft sofort wieder an – das ist der sogenannte „Kamineffekt“ oder Kurzschluss."
+    },
+    "12": {
+      "title": "Höhe: nicht zu niedrig, nicht zu hoch",
+      "content": "In Bodennähe gibt es mehr aufgewirbelten Staub und Allergene. Auf Dachhöhe wiederum kann – besonders im Sommer – die Wärmestrahlung der aufgeheizten Dachfläche die Temperatur der angesaugten Luft beeinflussen. Optimal sind in der Regel 2–3 Meter über dem Boden."
+    },
+    "13": {
+      "title": "Unser Expertentipp",
+      "content": "Verwenden Sie in Zeiten mit Geruchsbelastung (Heizsaison im Herbst und Winter, Düngung im Frühjahr) einen Aktivkohlefilter (MUK) und wechseln Sie im Frühling wieder zu einem F7-Feinfilter (oder F9, wenn das Gerät dafür ausgelegt ist), um den besten Pollenschutz zu erhalten. Der an die Jahreszeit angepasste Wechsel der beiden Filtertypen bietet das ganze Jahr über den besten Schutz!"
+    }
+  },
+  "mi-tortenik-ha-kisporolod-a-szurot": {
+    "1": {
+      "content": "Viele halten den Lüftungsfilter für „Zusatzkosten“, die man sich sparen kann. Die Wirklichkeit sieht ganz anders aus. Tag für Tag begegnen uns Anlagen, bei denen fehlende Wartung schwere – und teure – Folgen hatte. Der Filter ist kein Luxus: Er ist der Schutzschild Ihrer Anlage. Und wenn Sie den Schild wegnehmen, treffen die Schläge die Anlage direkt."
+    },
+    "2": {
+      "title": "„Horror“ in den Rohren",
+      "content": "Ohne Filter – oder mit vernachlässigten, gesättigten Filtern – haben Flusen, Staub, Fettdunst aus der Küche und Haushaltsschmutz freie Bahn ins Rohrnetz. Mit der Zeit bildet sich daraus eine klebrige, schwer zu entfernende Schicht an der Innenwand der Rohre.\n\nDie unmittelbaren Folgen:\n\n• Mehr Lärm: Durch den kleineren Querschnitt strömt die Luft schneller, was hörbares Pfeifen und Rauschen verursacht.\n\n• Höhere Stromrechnung: Der Ventilator muss deutlich stärker arbeiten, um dieselbe Luftmenge zu liefern. Das kann den Energieverbrauch um bis zu 15–25 % erhöhen.\n\n• Extrem teure Rohrreinigung: Eine professionelle Reinigung der Luftkanäle kostet mehrere Zehntausend Forint – und es ist nicht einmal sicher, dass sich der ursprüngliche Zustand vollständig wiederherstellen lässt."
+    },
+    "3": {
+      "caption": "So sieht ein Luftkanal von innen aus, wenn die Filter ihre Arbeit nicht tun. Die Ablagerung wird immer dicker und verengt den Querschnitt."
+    },
+    "4": {
+      "title": "Der „Held“, der sich geopfert hat",
+      "content": "Sehen Sie sich die Filter auf dem Bild genau an! Sie haben genau das getan, was sie sollten: Sie haben den Schmutz aufgehalten, BEVOR er in die Rohre und in den Wärmetauscher gelangen konnte.\n\nJa, sie sehen hässlich aus. Aber bedenken Sie: All dieser Schmutz, die Flusen und der Staub wären sonst in Ihrer Lunge, in Ihren Rohren oder im Wärmetauscher des Geräts gelandet. Der Filter hat sich „geopfert“, damit Ihre Anlage und die Gesundheit Ihrer Familie geschützt bleiben.\n\nDie Botschaft ist einfach: Lieber ein schmutziger Filter als eine schmutzige Lunge oder schmutzige Rohre!"
+    },
+    "5": {
+      "caption": "Diese Filter haben ihre Aufgabe erfüllt: Sie haben die Anlage und die Gesundheit der Familie geschützt. Es war Zeit für den Wechsel!"
+    },
+    "6": {
+      "title": "Das saubere Ziel: ein hygienisches Rohrnetz",
+      "content": "So sollte jedes Lüftungsrohrnetz von innen aussehen: sauber, hygienisch, ohne Ablagerungen. Dieser Zustand sorgt für ungehinderten Luftstrom, leisen Betrieb und gesunde Raumluft.\n\nVon allein stellt er sich aber nicht ein – dafür braucht es regelmäßigen Filterwechsel und Schutz auf der Abluftseite. Hier kommen die G2-Anemostatfilter (kegelförmige Filtervliese) ins Spiel, die das Rohrnetz an den Abluftstellen (Küche, Bad, WC) vor eindringendem Schmutz schützen."
+    },
+    "7": {
+      "caption": "Das Ziel: Jeder Luftkanal soll innen so sauber bleiben. Das gelingt mit regelmäßigem Filterwechsel und Anemostatfiltern."
+    },
+    "8": {
+      "title": "Expertentipp von szellozoszuro.hu",
+      "content": "Wichtig ist, den Unterschied zu verstehen: Die Filter im Zentralgerät (G4, F7, F9) schützen das Gerät und die eingeblasene Frischluft – sie sind für Ihre Gesundheit und die Ihrer Familie da. Die Anemostatfilter auf der Abluftseite (G2-Kegelfilter) schützen dagegen das Rohrnetz vor Verschmutzung aus den Räumen (Küchendunst, Flusen aus dem Bad). Für eine lange Lebensdauer der Anlage sind beide Verteidigungslinien unverzichtbar!"
+    },
+    "9": {
+      "title": "Wann wurden Ihre Anemostatfilter zuletzt kontrolliert?",
+      "content": "Wenn Sie sich nicht erinnern, wann Sie Ihre Filter zuletzt angesehen haben, ist es höchste Zeit! Warten Sie nicht, bis Ihre Anlage das Problem mit Lärm oder unangenehmen Gerüchen „meldet“. Vorbeugen ist immer billiger als reparieren."
+    }
+  },
+  "nyirkos-ido-szellozorendszer-ellensege": {
+    "1": {
+      "content": "Wussten Sie, dass Lüftungsfilter bei nebligem, feuchtem Herbst- und Winterwetter viel härter arbeiten als in den trockenen Sommermonaten? Viele denken nicht daran, aber die Luftfeuchtigkeit beeinflusst die Lebensdauer der Filter und die Effizienz der Anlage erheblich. Feuchtigkeit und Staub bilden zusammen einen stillen, aber umso gefährlicheren Feind."
+    },
+    "2": {
+      "title": "Der „Schlammeffekt“: wenn Staub klebrig wird",
+      "content": "Bei trockenem Wetter haften die Staubpartikel nur locker an den Filterfasern, und die Luft strömt relativ leicht hindurch. Bei feuchtem, nebligem Wetter sieht das ganz anders aus.\n\nIn sehr feuchter Luft nehmen die feinen Staubpartikel Feuchtigkeit auf und bilden auf den Filterfasern eine klebrige, schlammartige Schicht. Dieser „Schlammeffekt“ lässt den Filter dramatisch schneller verstopfen – er kann bis zu 2–3-mal schneller gesättigt sein als bei trockenem Wetter!\n\nStellen Sie es sich so vor: Trockener Staub lässt sich leicht wegfegen, aber schlammiger? Der klebt überall und ist kaum zu entfernen. Genau das passiert auch im Inneren des Filters."
+    },
+    "3": {
+      "title": "Höherer Widerstand: Die Anlage „ringt nach Luft“",
+      "content": "Wenn der feuchte Staub zwischen den Filterfasern eine immer dickere Schicht bildet, kommt die Luft immer schwerer hindurch. Die Anlage „ringt nach Luft“ – mit unmittelbaren, messbaren Folgen:\n\n• Höhere Stromrechnung: Der Ventilator muss mit höherer Leistung arbeiten, um dieselbe Luftmenge zu liefern. Das kann den Energieverbrauch um bis zu 20–30 % erhöhen.\n\n• Lauterer Betrieb: Der Motor läuft mit höherer Drehzahl, und mit steigendem Luftwiderstand rauscht und brummt die Anlage hörbar – besonders nachts ist das störend.\n\n• Unnötige Belastung des Geräts: Dauerhafte Überlastung verkürzt die Lebensdauer von Ventilator und Motor. Ein vorzeitiger Motortausch kostet ein Vielfaches des Filterpreises!"
+    },
+    "4": {
+      "title": "Hygiene und Gesundheit: die unsichtbare Gefahr",
+      "content": "Ein feuchter, staubiger Filter ist nicht nur ein mechanisches Problem – er ist auch ein ernstes Gesundheitsrisiko. Eine dauerhaft feuchte Umgebung voller organischer Stoffe ist ein idealer Nährboden für Mikroorganismen:\n\n• Schimmelpilze: Im feuchten Filtermaterial können Schimmelkolonien entstehen, deren Sporen in die Wohnung geblasen werden.\n\n• Bakterien: Die warme, feuchte Umgebung begünstigt die Vermehrung von Bakterien.\n\n• Unangenehme Gerüche: Die mikrobiologische Aktivität erzeugt einen muffigen, abgestandenen Geruch, den die Lüftung in der Wohnung verteilt.\n\nEin sauberer Filter ist die einzige Garantie für gesunde Raumluft. Das gilt besonders in feuchten Zeiten, in denen wegen der nebligen, feuchten Außenluft auch das Lüften über die Fenster keine Lösung ist."
+    },
+    "5": {
+      "title": "Expertentipp von szellozoszuro.hu",
+      "content": "Kontrollieren Sie Ihre Filter in feuchten Zeiten (Herbst und Winter) alle 2–3 Wochen! Sind sie dunkelgrau, verfärbt oder fühlen sie sich feucht an, wechseln Sie sie sofort! Warten Sie nicht den üblichen Wartungszyklus ab. Ein vorbeugender Wechsel ist immer billiger als die Reparatur von Folgeschäden."
+    },
+    "6": {
+      "title": "Lassen Sie Ihr Gerät nicht unnötig schuften!",
+      "content": "Die feuchte Jahreszeit ist eine zusätzliche Belastung für Ihre Lüftungsanlage. Regelmäßige Filterkontrolle und ein rascher Wechsel sorgen dafür, dass Ihr Gerät den ganzen Winter über leise, effizient und hygienisch arbeitet. Bestellen Sie noch heute frische Filter und schützen Sie Ihre Anlage vor den stillen Schäden durch Feuchtigkeit!"
+    }
+  },
+  "azbeszt-szellozteto-szurovedelem": {
+    "1": {
+      "content": "In den letzten Wochen haben uns immer mehr Anfragen aus Sopron und der Umgebung von Szombathely erreicht. Die Menschen machen sich Sorgen und fragen zu Recht: Wenn draußen Asbest in der Luft ist, sind wir dann zu Hause sicher?\n\nGreenpeace hat bestätigt, dass die aus österreichischen Steinbrüchen nach Ungarn gelangende Asbestbelastung nach Kőszeg und Szombathely auch in Sopron nachweisbar ist. Laut einem Bericht von Telex ist die Belastung der westungarischen Orte nach vorläufigen Daten deutlich höher als bisher angenommen. HVG schrieb, dass im Komitat Vas – unter anderem in Sárvár, Körmend, Táplánszentkereszt, Gencsapáti, Peresznye und Torony – sowie in mehreren österreichischen Orten Untersuchungen laufen.\n\nIn dieser Lage fragen viele unserer Kunden: Was kann eine Lüftungsanlage mit Wärmerückgewinnung leisten? Sehen wir uns die Fakten an."
+    },
+    "2": {
+      "title": "Was ist Asbest, und warum ist gerade die geringe Größe gefährlich?",
+      "content": "Asbest ist kein Staub im alltäglichen Sinn, sondern ein faserförmiges Mineral, dessen Gefährlichkeit gerade in ihrer Größe liegt. Nach der Definition der WHO ist eine für die Atemwege gefährliche Asbestfaser länger als 5 Mikrometer, hat einen Durchmesser von weniger als 3 Mikrometern und ein Verhältnis von Länge zu Durchmesser von mehr als drei.\n\nEin menschliches Haar ist 50–100 Mikrometer dick. Diese Fasern sind also Dutzende Male dünner als ein Haar, die feinsten sogar mehrere Hundert Mal. Deshalb schweben sie lange in der Luft und können unbemerkt eingeatmet werden.\n\nNach Angaben des Chemikalienexperten von Greenpeace setzen sich die Fasern in den Atemwegen fest, kapseln sich dort ein und können noch Jahrzehnte später Krebs verursachen."
+    },
+    "3": {
+      "caption": "Abscheidegrad der Filterklassen im Partikelbereich von Asbest (nach EN 779 / ISO 16890). Der kritische Bereich von Asbeststaub liegt bei 0,5–5 µm: Hier entscheidet sich, wie gut der Filter schützt."
+    },
+    "4": {
+      "title": "Schützt die Lüftungsanlage? Ja – aber nur mit dem richtigen Filter",
+      "content": "Das Wesen der Lüftung mit Wärmerückgewinnung ist, dass die Frischluft ausschließlich über den eingebauten Filter in die Wohnung gelangt. Die Fenster sind geschlossen, den gesamten Luftwechsel des Hauses übernimmt das Gerät. Der Schutz des Wohnraums hängt daher von der Qualität des Filters ab.\n\n• G4: Dieser Filter ist in den meisten Geräten ab Werk eingebaut; in dieser Lage bietet er keinen ausreichenden Schutz.\n\n• M5: deutlich besser, lässt aber im kritischen Bereich von 0,5–1 µm immer noch 50–70 % der Partikel durch.\n\n• F7: die erste Klasse, mit der sich ein echter Schutz erreichen lässt – sie hält 75–99 % im gesamten Größenbereich von Asbeststaub zurück.\n\n• F9: verbessert den Schutz weiter, besonders bei den kleinsten Fasern (schon bei 0,5 µm 90–95 %)."
+    },
+    "5": {
+      "caption": "G4-Grobfilter, M5 (ePM10), F7-Feinfilter (ePM1) und Aktivkohlefilter nebeneinander."
+    },
+    "6": {
+      "title": "Und der Aktivkohlefilter?",
+      "content": "Der Aktivkohlefilter ist kein Partikelfilter: Er dient dazu, gasförmige Schadstoffe, Gerüche und flüchtige organische Verbindungen zu binden. Gegen Asbest schützt er allein nicht, und er ersetzt keinen F7- oder F9-Filter. Wo auch gasförmige Schadstoffe vorkommen (nahe einer stark befahrenen Straße oder eines Industriegebiets), empfiehlt sich die Kombination mit einem F7-Filter."
+    },
+    "7": {
+      "title": "Was tun, wenn Sie eine Lüftungsanlage mit Wärmerückgewinnung haben?",
+      "content": "1. Prüfen Sie, welcher Filter in Ihrem Gerät steckt. Ist es ein G4, lohnt sich der Wechsel auf F7 oder, wenn das Gerät dafür geeignet ist, auf F9.\n\n2. Kontrollieren Sie häufiger. Bei belasteter Außenluft ist der Filter schneller gesättigt. Statt des üblichen Wechsels 1–2-mal im Jahr prüfen Sie den Zustand jetzt alle 3–4 Monate und wechseln Sie den Filter bei Bedarf. Ein voller Filter filtert nicht nur schlechter, er behindert auch den Luftstrom.\n\n3. Halten Sie die Fenster geschlossen. Die Lüftungsanlage schützt nur, wenn der Luftwechsel des Hauses über sie erfolgt. Durch offene Fenster strömt ungefilterte Luft direkt herein."
+    },
+    "8": {
+      "title": "Und wenn Sie keine Lüftungsanlage haben?",
+      "content": "Dann hängt die Raumluft von der natürlichen Infiltration ab: Die Luft, die durch Fensterdichtungen, Mauerritzen und Türspalten eindringt, ist ungefiltert. Am wichtigsten ist, nicht bei offenem Fenster zu lüften, besonders an stark befahrenen Straßen, in der Nähe von Bau- und Pflasterarbeiten und bei trockenem, windigem Wetter.\n\nWenn Sie bauen, renovieren oder langfristig planen, ist der Einbau einer Lüftungsanlage mit Wärmerückgewinnung auch in dieser Lage eine gut begründete Entscheidung: Sie bietet nicht nur gegen Asbest, sondern auch gegen Pollen, Feinstaub (PM2,5) und andere Luftschadstoffe dauerhaften, automatischen Schutz."
+    },
+    "9": {
+      "title": "Wir helfen Ihnen bei der Auswahl",
+      "content": "Haben Sie Fragen zur passenden Filterklasse für Ihr Gerät, oder brauchen Sie Hilfe beim Filterwechsel? Wenden Sie sich gerne an uns! F7- und F9-Filter finden Sie nach Gerätemarke auf unserer Seite „Filter“."
+    }
+  },
+  "elhasznalt-szuro-hova-dobjam": {
+    "1": {
+      "content": "Vor Kurzem fragte uns ein Kunde, ob er den ausgewechselten Filter einfach in den Müll werfen darf. Eine gute Frage, über die sicher auch andere schon nachgedacht haben!"
+    },
+    "2": {
+      "title": "Restmüll: ja",
+      "content": "Der gebrauchte Filter einer privaten Lüftungsanlage mit Wärmerückgewinnung ist normaler Hausmüll und darf in die Restmülltonne."
+    },
+    "3": {
+      "title": "Getrennte Sammlung: nein",
+      "content": "Der Filter hat genau seine Aufgabe erfüllt: Er hat Staub, Pollen und Schmutz aufgefangen. Deshalb ist er nicht recycelbar, auch wenn sein Rahmen aus Karton oder Kunststoff besteht."
+    },
+    "4": {
+      "title": "Tipp für den staubfreien Wechsel",
+      "content": "Geben Sie den entnommenen Filter sofort in einen Beutel und binden Sie ihn zu. So gelangt der aufgefangene Staub nicht zurück in die Raumluft. Allergikern empfehlen wir zusätzlich Handschuhe."
+    },
+    "5": {
+      "title": "Nicht vergessen",
+      "content": "In der Regel empfiehlt es sich, den Filter halbjährlich zu wechseln, damit die Anlage saubere, gesunde Luft liefert. Den passenden Filter für Ihren Gerätetyp finden Sie auf unserer Seite „Filter“."
+    }
+  },
+  "sandler-ag-szuroanyag": {
+    "1": {
+      "content": "Viele halten den Filterwechsel für eine lästige Pflicht und denken: „Ein billiger Filter tut es auch.“ Dabei ist der Filter das wichtigste Schutz- und Strömungselement einer Lüftungsanlage mit Wärmerückgewinnung.\n\nBilliges Filtermaterial unbekannter Herkunft ist wie ungeeignetes Motoröl in einem Premiumauto: Das Gerät läuft eine Weile, aber der Wirkungsgrad bricht ein, der Verbrauch steigt und die Bauteile verschleißen vorzeitig. Was macht ein deutsches Filtermaterial der Sandler AG anders? Hier sind die technischen Fakten."
+    },
+    "2": {
+      "title": "1. Progressive Faserstruktur für mehr Staubspeicherung (DHC)",
+      "content": "Auf der Oberfläche billiger Filter bildet der Staub in kürzester Zeit eine dichte, undurchlässige Schicht (Oberflächenverstopfung). Die synthetischen Vliesstoffe der Sandler AG sind dagegen progressiv aufgebaut:\n\n• Äußere Schicht: eine lockerere Faserstruktur, die größere Staubpartikel zurückhält.\n\n• Innere Schicht: immer dichtere Mikrofasern, die die feinsten Partikel einfangen, entsprechend der Norm ISO 16890.\n\nSo verstopft der Staub nicht die äußerste Oberfläche, sondern verteilt sich über die gesamte Tiefe des Filters. Das bedeutet eine deutlich höhere Staubspeicherkapazität (Dust Holding Capacity, DHC) und eine längere Lebensdauer."
+    },
+    "3": {
+      "title": "2. Niedriger Anfangsdruckverlust (ΔP0) = geringerer Stromverbrauch",
+      "content": "Die Ventilatoren müssen den Strömungswiderstand des Filters überwinden. Minderwertiges Filtermaterial hat einen hohen Widerstand, deshalb laufen die Ventilatoren mit höherer Drehzahl. Schon 10–20 Pa zusätzlicher Druckverlust bedeuten einen messbaren Mehrverbrauch an Strom, 365 Tage im Jahr, 24 Stunden am Tag – außerdem nimmt der Lärm zu, und die Lager verschleißen schneller.\n\nDie Fasergeometrie der Sandler AG verbindet einen niedrigen Anfangsdruckverlust mit einem hohen Abscheidegrad und schont so das Gerät und Ihren Geldbeutel."
+    },
+    "4": {
+      "title": "3. Bindemittelfreie, thermisch verfestigte Fasern (Hygiene)",
+      "content": "Die Luft aus der Lüftungsanlage atmen wir im Schlafzimmer und im Wohnzimmer ein. Die Filtermaterialien der Sandler AG:\n\n• bestehen aus 100 % synthetischen, thermisch verfestigten Fasern;\n\n• enthalten keine chemischen Bindemittel, Kunstharze oder Klebstoffe und geben daher keine flüchtigen organischen Verbindungen (VOC) ab;\n\n• sind hydrophob (wasserabweisend): Auch bei hoher Luftfeuchtigkeit weichen sie nicht auf, fallen nicht in sich zusammen und bieten Schimmel und Bakterien keinen Nährboden."
+    },
+    "5": {
+      "title": "Vergleich: Warum sich Qualität lohnt",
+      "content": "• Struktur – Billiger Filter: homogene, schnell verstopfende Oberfläche. Sandler AG: progressive Staubspeicherung in der Tiefe.\n\n• Druckverlust (ΔP) – Billiger Filter: hoch, erhöht Stromverbrauch und Lärm. Sandler AG: optimaler, niedriger Strömungswiderstand.\n\n• Lebensdauer – Billiger Filter: schnell gesättigt. Sandler AG: langer, stabiler Betriebszyklus.\n\n• Materialsicherheit – Billiger Filter: möglicherweise chemische Bindemittel und Klebstoffe. Sandler AG: 100 % synthetisch, chemikalienfrei, hydrophob.\n\n• Geräteschutz – Billiger Filter: belastet den Ventilatormotor. Sandler AG: schont das Lüftungsgerät."
+    },
+    "6": {
+      "caption": "Vergleich zwischen einem billigen No-Name-Filter und Premium-Filtermaterial der Sandler AG."
+    },
+    "7": {
+      "title": "Fazit",
+      "content": "Ein Premiumfilter ist kein Luxus, sondern eine Investition in die Lebensdauer der Anlage und die Gesundheit Ihrer Familie. Unsere Alternativfilter aus Sandler-AG-Filtermaterial tragen dazu bei, dass Ihre Lüftungsanlage so arbeitet, wie der Planer es sich gedacht hat: leise, energiesparend und mit frischer, sauberer Luft."
+    }
+  }
+}
