@@ -16,31 +16,31 @@ describe('useCanonical', () => {
 
   it('returns correct canonical URL for /de/', () => {
     mockPathname = '/de/'
-    expect(useCanonical()).toBe('https://szellozoszuro.hu/de')
+    expect(useCanonical()).toBe('https://szellozoszuro.hu/de/')
   })
 
   it('returns correct canonical URL for /gyik', () => {
     mockPathname = '/gyik'
-    expect(useCanonical()).toBe('https://szellozoszuro.hu/gyik')
+    expect(useCanonical()).toBe('https://szellozoszuro.hu/gyik/')
   })
 
-  it('strips trailing slashes', () => {
-    mockPathname = '/about/'
-    expect(useCanonical()).toBe('https://szellozoszuro.hu/about')
+  it('keeps exactly one trailing slash', () => {
+    mockPathname = '/about//'
+    expect(useCanonical()).toBe('https://szellozoszuro.hu/about/')
   })
 
   it('handles nested paths', () => {
     mockPathname = '/blog/my-post'
-    expect(useCanonical()).toBe('https://szellozoszuro.hu/blog/my-post')
+    expect(useCanonical()).toBe('https://szellozoszuro.hu/blog/my-post/')
   })
 
   it('maps /terms alias to /aszf canonical', () => {
     mockPathname = '/terms'
-    expect(useCanonical()).toBe('https://szellozoszuro.hu/aszf')
+    expect(useCanonical()).toBe('https://szellozoszuro.hu/aszf/')
   })
 
   it('maps /de/terms alias to /de/aszf canonical', () => {
     mockPathname = '/de/terms'
-    expect(useCanonical()).toBe('https://szellozoszuro.hu/de/aszf')
+    expect(useCanonical()).toBe('https://szellozoszuro.hu/de/aszf/')
   })
 })

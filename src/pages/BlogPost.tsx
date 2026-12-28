@@ -12,6 +12,7 @@ import SeoMeta from '@/components/seo/SeoMeta'
 import useBlogs from '@/hooks/use-blogs'
 import useCanonical from '@/hooks/use-canonical'
 import usePath from '@/hooks/use-path'
+import blogPageTitle from '@/lib/blog-page-title'
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>()
@@ -27,6 +28,7 @@ const BlogPost = () => {
 
   const post = posts[0]
   const title = isGerman ? post.titleDe : post.title
+  const pageTitle = blogPageTitle(title)
   const excerpt = isGerman ? post.excerptDe : post.excerpt
   const alt = isGerman ? post.altDe : post.alt
   const author = `${post.authorFirstName} ${post.authorLastName}`
@@ -34,13 +36,13 @@ const BlogPost = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>{title} | szellozoszuro.hu</title>
+        <title>{pageTitle}</title>
         <meta name="description" content={excerpt} />
         <link rel="canonical" href={canonicalUrl} />
       </Helmet>
 
       <SeoMeta
-        title={`${title} | szellozoszuro.hu`}
+        title={pageTitle}
         description={excerpt}
         url={canonicalUrl}
         image={post.image}
