@@ -30,6 +30,7 @@ const BlogPost = () => {
   const title = isGerman ? post.titleDe : post.title
   const pageTitle = blogPageTitle(title)
   const excerpt = isGerman ? post.excerptDe : post.excerpt
+  const category = isGerman ? post.categoryDe : post.category
   const alt = isGerman ? post.altDe : post.alt
   const author = `${post.authorFirstName} ${post.authorLastName}`
 
@@ -73,7 +74,7 @@ const BlogPost = () => {
               {/* Category & Read Time */}
               <div className="flex items-center gap-3 mb-4">
                 <span className="px-3 py-1 rounded-full bg-cyan/10 text-cyan text-sm font-medium">
-                  {post.category}
+                  {category}
                 </span>
                 <span className="flex items-center gap-1.5 text-muted-foreground text-sm">
                   <Clock className="w-4 h-4" />
@@ -83,7 +84,7 @@ const BlogPost = () => {
 
               {/* Title */}
               <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-foreground mb-6">
-                {post.title}
+                {title}
               </h1>
 
               {/* Author & Date */}

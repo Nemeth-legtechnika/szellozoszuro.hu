@@ -1,13 +1,15 @@
 import { render, screen } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
-import { describe, expect, it, vi } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 import BlogPost from '@/pages/BlogPost'
+
+const i18nState = vi.hoisted(() => ({ language: 'hu' }))
 
 vi.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string) => key,
-    i18n: { language: 'hu' },
+    i18n: { language: i18nState.language },
   }),
 }))
 
@@ -38,6 +40,21 @@ const renderBlogPost = (slug: string) =>
   )
 
 describe('BlogPost', () => {
+  beforeEach(() => {
+    i18nState.language = 'hu'
+  })
+
+  it.each([
+    ['hu', 'Az aktív szén ereje: Több, mint egy egyszerű porszűrő!', 'Technológia'],
+    ['de', 'Die Kraft der Aktivkohle: Mehr als ein einfacher Staubfilter!', 'Technologie'],
+  ])('shows the heading and category in %s', (language, heading, category) => {
+    i18nState.language = language
+    renderBlogPost('aktiv-szen-szuro-mukodes')
+
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(heading)
+    expect(screen.getByText(category)).toBeInTheDocument()
+  })
+
   it('redirects to blog list for unknown slug', () => {
     renderBlogPost('non-existent-post')
 
